@@ -1,0 +1,61 @@
+   ▲ Next.js 15.3.5
+   - Local:        http://localhost:3000
+   - Network:      http://21.0.3.42:3000
+   - Environments: .env
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+ ✓ Ready in 2.6s
+ ○ Compiling / ...
+ ✓ Compiled / in 4.9s (764 modules)
+ GET / 200 in 5257ms
+ GET / 200 in 46ms
+ GET / 200 in 56ms
+ GET / 200 in 72ms
+ GET / 200 in 71ms
+ GET / 200 in 35ms
+ GET / 200 in 34ms
+ GET / 200 in 37ms
+ GET / 200 in 45ms
+ GET / 200 in 91ms
+ GET / 200 in 91ms
+ ✓ Compiled in 357ms (359 modules)
+ GET / 200 in 23ms
+ ✓ Compiled in 293ms (359 modules)
+ GET / 200 in 27ms
+ ✓ Compiled in 222ms (359 modules)
+ GET / 200 in 16ms
+ ✓ Compiled in 154ms (359 modules)
+ GET / 200 in 15ms
+ ✓ Compiled in 275ms (359 modules)
+ GET / 200 in 16ms
+ ✓ Compiled in 219ms (359 modules)
+ GET / 200 in 18ms
+ ✓ Compiled in 155ms (359 modules)
+ GET / 200 in 15ms
+ ✓ Compiled in 195ms (359 modules)
+ GET / 200 in 17ms
+ ✓ Compiled in 165ms (359 modules)
+ GET / 200 in 15ms
+ ✓ Compiled in 169ms (359 modules)
+ GET / 200 in 20ms
+ ✓ Compiled in 215ms (359 modules)
+ GET / 200 in 16ms
+ ✓ Compiled in 216ms (359 modules)
+ GET / 200 in 15ms
+ ✓ Compiled in 148ms (359 modules)
+ GET / 200 in 14ms
+ ✓ Compiled in 158ms (359 modules)
+ GET / 200 in 15ms
+ ✓ Compiled in 127ms (359 modules)
+ GET / 200 in 14ms
+ ✓ Compiled in 152ms (359 modules)
+ GET / 200 in 14ms
+ ✓ Compiled in 139ms (359 modules)
+ GET / 200 in 14ms
+ ✓ Compiled in 129ms (359 modules)
+ GET / 200 in 13ms

@@ -1,0 +1,24 @@
+{
+  "name": "competition-scoring-system",
+  "version": "1.0.0",
+  "description": "A comprehensive Laravel-based competition scoring system with real-time ranking and multi-role access control.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [
+    "laravel",
+    "competition",
+    "scoring",
+    "ranking",
+    "judging"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "axios": "^1.6.4",
+    "laravel-vite-plugin": "^1.0.0",
+    "vite": "^5.0.0"
+  }
+}
